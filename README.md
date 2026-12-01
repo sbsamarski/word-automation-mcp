@@ -47,8 +47,8 @@ Add this entry:
 {
   "mcpServers": {
     "word": {
-      "command": "C:\Users\serge\.pi\agent\mcp-servers\sources\word-automation-mcp\.venv\Scripts\python.exe",
-      "args": ["D:\\Sergey\\Development\\Agent\\word-automation-mcp\\server.py"],
+      "command": "C:\\Users\\serge\\.pi\\agent\\mcp-servers\\sources\\word-automation-mcp\\.venv\\Scripts\\python.exe",
+      "args": ["C:\\Users\\serge\\.pi\\agent\\mcp-servers\\sources\\word-automation-mcp\\server.py"],
       "description": "Deep Microsoft Word .docx editing through Word COM automation",
       "exposure": "direct",
       "enabled": true
