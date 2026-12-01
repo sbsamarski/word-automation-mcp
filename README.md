@@ -20,13 +20,13 @@ A full smoke test ran against a real 14-table employment form. It exercised ever
 ## Install
 
 ```powershell
-python -m pip install -r D:\Sergey\Development\Agent\word-automation-mcp\requirements.txt
+python -m pip install -r C:\Users\serge\.pi\agent\mcp-servers\sources\word-automation-mcp\requirements.txt
 ```
 
 For a package install:
 
 ```powershell
-python -m pip install -e D:\Sergey\Development\Agent\word-automation-mcp
+python -m pip install -e C:\Users\serge\.pi\agent\mcp-servers\sources\word-automation-mcp
 ```
 
 After a package install, the server command is:
@@ -47,7 +47,7 @@ Add this entry:
 {
   "mcpServers": {
     "word": {
-      "command": "python",
+      "command": "C:\Users\serge\.pi\agent\mcp-servers\sources\word-automation-mcp\.venv\Scripts\python.exe",
       "args": ["D:\\Sergey\\Development\\Agent\\word-automation-mcp\\server.py"],
       "description": "Deep Microsoft Word .docx editing through Word COM automation",
       "exposure": "direct",
