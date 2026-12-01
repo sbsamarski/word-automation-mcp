@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "word-automation-mcp"
+version = "1.1.0"
+description = "Feature-rich MCP server for deep Microsoft Word .docx editing through Word COM automation"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "word-automation-mcp contributors" }]
+keywords = ["mcp", "word", "docx", "automation", "com", "editing"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Topic :: Office/Business :: Office Suites",
+]
+dependencies = [
+  "mcp>=2.0.0,<3.0.0",
+  "pywin32>=305; sys_platform == 'win32'",
+]
+
+[project.scripts]
+word-automation-mcp = "word_automation_mcp.server:main"
+
+[tool.setuptools.packages.find]
+include = ["word_automation_mcp*"]
+
+[project.urls]
+Homepage = "https://github.com/sbsamarski/word-automation-mcp"
+Issues = "https://github.com/sbsamarski/word-automation-mcp/issues"
